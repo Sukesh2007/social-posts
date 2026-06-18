@@ -1,0 +1,6 @@
+venv/
+.env
+app/__pycache__/
+app/routers/__pycache__/
+alembic/__pycache__/
+alembic/versions/__pycache__/
